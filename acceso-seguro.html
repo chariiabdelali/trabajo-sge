@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Acceso Seguro - SGE Dolibarr</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+    <nav>
+        <div class="nav-contenedor">
+            <a href="index.html" class="nav-logo">
+                <i class="fa-solid fa-chart-line"></i> SGE Dolibarr
+            </a>
+            <ul class="nav-enlaces">
+                <li><a href="index.html"><i class="fa-solid fa-house"></i> Inicio</a></li>
+                <li><a href="que-es-sge.html"><i class="fa-solid fa-book"></i> ¿Qué es un SGE?</a></li>
+                <li><a href="instalacion.html"><i class="fa-solid fa-gear"></i> Instalación</a></li>
+                <li><a href="administracion.html"><i class="fa-solid fa-screwdriver-wrench"></i> Administración</a></li>
+                <li><a href="acceso-seguro.html"><i class="fa-solid fa-lock"></i> Acceso Seguro</a></li>
+                <li><a href="informes.html"><i class="fa-solid fa-chart-bar"></i> Informes</a></li>
+            </ul>
+            <button class="btn-hamburguesa" id="btn-hamburguesa">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <div class="menu-movil" id="menu-movil">
+        <ul>
+            <li><a href="index.html"><i class="fa-solid fa-house"></i> Inicio</a></li>
+            <li><a href="que-es-sge.html"><i class="fa-solid fa-book"></i> ¿Qué es un SGE?</a></li>
+            <li><a href="instalacion.html"><i class="fa-solid fa-gear"></i> Instalación</a></li>
+            <li><a href="administracion.html"><i class="fa-solid fa-screwdriver-wrench"></i> Administración</a></li>
+            <li><a href="acceso-seguro.html"><i class="fa-solid fa-lock"></i> Acceso Seguro</a></li>
+            <li><a href="informes.html"><i class="fa-solid fa-chart-bar"></i> Informes</a></li>
+        </ul>
+    </div>
+
+    <div class="cabecera-pagina">
+        <h1><i class="fa-solid fa-lock"></i> Acceso Seguro a la Información</h1>
+        <p>Roles, privilegios y mecanismos de seguridad en Dolibarr</p>
+    </div>
+
+    <main>
+
+        <!-- Importancia de la seguridad -->
+        <div class="seccion">
+            <h2><i class="fa-solid fa-shield-halved"></i> ¿Por qué es importante la seguridad?</h2>
+            <p>Un SGE guarda información muy sensible de la empresa: datos de clientes, precios, facturas, nóminas... Si cualquier persona puede ver o modificar todo, puede haber problemas graves. Por eso es fundamental controlar <strong>quién puede ver qué</strong> y <strong>quién puede hacer qué</strong>.</p>
+            <div class="aviso azul">
+                <i class="fa-solid fa-key"></i>
+                <div><strong>Principio de mínimo privilegio:</strong> Cada usuario debe tener solo los permisos necesarios para hacer su trabajo. Nada más. Así se reducen los errores y los accesos no autorizados.</div>
+            </div>
+        </div>
+
+        <!-- Roles -->
+        <div class="seccion">
+            <h2><i class="fa-solid fa-users-gear"></i> Roles de usuario en Dolibarr</h2>
+            <p>Dolibarr gestiona la seguridad mediante <strong>usuarios y grupos</strong>. A cada usuario se le asignan permisos concretos para cada módulo. Hay tres tipos de perfiles principales:</p>
+
+            <!-- Rol Administrador -->
+            <div class="rol-tarjeta">
+                <div class="rol-cabecera">
+                    <span class="rol-badge"><i class="fa-solid fa-crown"></i> Administrador</span>
+                    <h4>Acceso total al sistema</h4>
+                </div>
+                <ul>
+                    <li>Puede ver y modificar todo el sistema</li>
+                    <li>Crea, modifica y elimina usuarios</li>
+                    <li>Activa y desactiva módulos</li>
+                    <li>Accede a los registros de seguridad</li>
+                    <li>Puede hacer copias de seguridad</li>
+                </ul>
+            </div>
+
+            <!-- Rol Usuario -->
+            <div class="rol-tarjeta">
+                <div class="rol-cabecera">
+                    <span class="rol-badge naranja"><i class="fa-solid fa-user"></i> Usuario normal</span>
+                    <h4>Acceso según permisos asignados</h4>
+                </div>
+                <ul>
+                    <li>Solo accede a los módulos que le ha dado el administrador</li>
+                    <li>Puede tener permiso de lectura, creación o modificación por separado</li>
+                    <li>No puede acceder a la configuración del sistema</li>
+                    <li>No puede ver datos de otros usuarios sin permiso</li>
+                </ul>
+            </div>
+
+            <!-- Rol Solo lectura -->
+            <div class="rol-tarjeta">
+                <div class="rol-cabecera">
+                    <span class="rol-badge verde"><i class="fa-solid fa-eye"></i> Solo lectura</span>
+                    <h4>Solo puede consultar información</h4>
+                </div>
+                <ul>
+                    <li>Puede ver los datos pero no modificarlos</li>
+                    <li>Útil para directivos que consultan informes</li>
+                    <li>No puede crear ni borrar nada</li>
+                </ul>
+            </div>
+
+            <!-- Captura: lista de usuarios en Dolibarr -->
+            <img src="img/acceso1.png" alt="Lista de usuarios y grupos en Dolibarr" class="captura">
+            <p class="pie-captura"><i class="fa-solid fa-camera"></i> Pantalla de Usuarios y Grupos mostrando los usuarios creados en el sistema</p>
+        </div>
+
+        <!-- Asignar permisos -->
+        <div class="seccion">
+            <h2><i class="fa-solid fa-sliders"></i> Cómo asignar permisos a un usuario</h2>
+            <p>Los permisos se asignan módulo a módulo para cada usuario. Podemos dar permiso de leer, crear, modificar o borrar de forma independiente.</p>
+            <ul class="lista-pasos">
+                <li><div><strong>Ir a Usuarios y grupos → Listado de usuarios</strong> y hacer clic en el usuario.</div></li>
+                <li><div><strong>Hacer clic en la pestaña "Permisos"</strong> dentro del perfil del usuario.</div></li>
+                <li><div><strong>Ver todos los módulos</strong> con sus acciones disponibles.</div></li>
+                <li><div><strong>Activar los permisos</strong> que queremos dar al usuario haciendo clic en las estrellas.</div></li>
+                <li><div><strong>Los cambios se guardan</strong> automáticamente al hacer clic.</div></li>
+            </ul>
+            <!-- Captura: pantalla de permisos por módulo del usuario -->
+            <img src="img/acceso2.png" alt="Pantalla de permisos del usuario por módulo" class="captura">
+            <p class="pie-captura"><i class="fa-solid fa-camera"></i> Pantalla de Permisos del usuario donde se asignan los accesos por módulo</p>
+        </div>
+
+        <!-- Grupos de usuarios -->
+        <div class="seccion">
+            <h2><i class="fa-solid fa-user-group"></i> Grupos de usuarios</h2>
+            <p>Si tenemos muchos usuarios con el mismo tipo de acceso, podemos crear grupos. Así en vez de configurar cada usuario por separado, configuramos el grupo y asignamos los usuarios a él.</p>
+            <ul class="lista-pasos">
+                <li><div><strong>Ir a Usuarios y grupos → Grupos → Nuevo grupo</strong></div></li>
+                <li><div><strong>Dar un nombre al grupo</strong> (ej: "Comerciales", "Contabilidad", "Almacén").</div></li>
+                <li><div><strong>Añadir una descripción</strong> para saber para qué sirve el grupo.</div></li>
+                <li><div><strong>Hacer clic en "Crear el grupo"</strong> y luego asignar permisos al grupo.</div></li>
+            </ul>
+            <!-- Captura: formulario de creación de nuevo grupo -->
+            <img src="img/acceso3.png" alt="Formulario de creación de nuevo grupo de usuarios" class="captura">
+            <p class="pie-captura"><i class="fa-solid fa-camera"></i> Formulario para crear un nuevo grupo de usuarios en Dolibarr</p>
+        </div>
+
+        <!-- Configuración de seguridad -->
+        <div class="seccion">
+            <h2><i class="fa-solid fa-key"></i> Configuración de seguridad</h2>
+            <p>Desde la sección de Seguridad podemos configurar opciones importantes como el tiempo de sesión, los permisos avanzados y el registro de eventos de seguridad.</p>
+            <ul class="lista-pasos">
+                <li><div><strong>Ir a Configuración → Seguridad</strong> en el menú de la izquierda.</div></li>
+                <li><div><strong>Activar los derechos avanzados</strong> en los permisos de los módulos.</div></li>
+                <li><div><strong>Configurar el Timeout de sesión</strong> (tiempo que puede estar inactivo el usuario).</div></li>
+                <li><div><strong>Configurar las contraseñas</strong>: longitud mínima y complejidad requerida.</div></li>
+            </ul>
+            <!-- Captura: pantalla de configuración de seguridad -->
+            <img src="img/acceso4.png" alt="Pantalla de configuración de seguridad de Dolibarr" class="captura">
+            <p class="pie-captura"><i class="fa-solid fa-camera"></i> Pantalla de Configuración de Seguridad con los parámetros disponibles</p>
+        </div>
+
+        <!-- Registro de eventos -->
+        <div class="seccion">
+            <h2><i class="fa-solid fa-scroll"></i> Registro de eventos de seguridad</h2>
+            <p>Dolibarr puede registrar automáticamente todas las acciones de seguridad: quién entra, quién falla al entrar, quién cierra sesión, quién crea usuarios, etc. Esto permite controlar todo lo que ocurre en el sistema.</p>
+            <div class="cuadricula-features">
+                <div class="feature-item">
+                    <i class="fa-solid fa-right-to-bracket"></i>
+                    <h4>USER_LOGIN</h4>
+                    <p>Registra cada inicio de sesión con fecha y hora.</p>
+                </div>
+                <div class="feature-item">
+                    <i class="fa-solid fa-triangle-exclamation"></i>
+                    <h4>USER_LOGIN_FAILED</h4>
+                    <p>Registra los intentos fallidos de acceso.</p>
+                </div>
+                <div class="feature-item">
+                    <i class="fa-solid fa-right-from-bracket"></i>
+                    <h4>USER_LOGOUT</h4>
+                    <p>Registra cada cierre de sesión.</p>
+                </div>
+                <div class="feature-item">
+                    <i class="fa-solid fa-user-plus"></i>
+                    <h4>USER_CREATE</h4>
+                    <p>Registra la creación de nuevos usuarios.</p>
+                </div>
+            </div>
+            <!-- Captura: pantalla de eventos de seguridad rastreables -->
+            <img src="img/acceso5.png" alt="Eventos de seguridad rastreables en Dolibarr" class="captura">
+            <p class="pie-captura"><i class="fa-solid fa-camera"></i> Lista de eventos de seguridad que se pueden activar para rastrear en Dolibarr</p>
+        </div>
+
+        <!-- Tabla resumen -->
+        <div class="seccion">
+            <h2><i class="fa-solid fa-table"></i> Resumen de permisos por perfil</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th><i class="fa-solid fa-list"></i> Acción</th>
+                        <th><i class="fa-solid fa-crown"></i> Administrador</th>
+                        <th><i class="fa-solid fa-user"></i> Usuario</th>
+                        <th><i class="fa-solid fa-eye"></i> Solo lectura</th>
+                    </tr>
+                </thead>
+                <!--esta parte con chatgpt-->
+                <tbody>
+                    <tr><td>Ver datos</td><td>✅ Sí</td><td>✅ Según módulo</td><td>✅ Sí</td></tr>
+                    <tr><td>Crear registros</td><td>✅ Sí</td><td>✅ Si tiene permiso</td><td>❌ No</td></tr>
+                    <tr><td>Modificar registros</td><td>✅ Sí</td><td>✅ Si tiene permiso</td><td>❌ No</td></tr>
+                    <tr><td>Eliminar registros</td><td>✅ Sí</td><td>⚠️ Raramente</td><td>❌ No</td></tr>
+                    <tr><td>Configurar el sistema</td><td>✅ Sí</td><td>❌ No</td><td>❌ No</td></tr>
+                    <tr><td>Gestionar usuarios</td><td>✅ Sí</td><td>❌ No</td><td>❌ No</td></tr>
+                    <tr><td>Ver logs de seguridad</td><td>✅ Sí</td><td>❌ No</td><td>❌ No</td></tr>
+                </tbody>
+            </table>
+        </div>
+
+    </main>
+
+    <button id="btn-arriba" title="Volver arriba">
+        <i class="fa-solid fa-chevron-up"></i>
+    </button>
+
+    <footer>
+        <p>
+            <i class="fa-solid fa-code"></i> Trabajo de Lenguaje de Marcas &nbsp;|&nbsp;
+            SGE con Dolibarr &nbsp;|&nbsp;
+            <a href="https://github.com" target="_blank"><i class="fa-brands fa-github"></i> Ver en GitHub</a>
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

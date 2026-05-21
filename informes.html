@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Informes y Exportación - SGE Dolibarr</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+    <nav>
+        <div class="nav-contenedor">
+            <a href="index.html" class="nav-logo">
+                <i class="fa-solid fa-chart-line"></i> SGE Dolibarr
+            </a>
+            <ul class="nav-enlaces">
+                <li><a href="index.html"><i class="fa-solid fa-house"></i> Inicio</a></li>
+                <li><a href="que-es-sge.html"><i class="fa-solid fa-book"></i> ¿Qué es un SGE?</a></li>
+                <li><a href="instalacion.html"><i class="fa-solid fa-gear"></i> Instalación</a></li>
+                <li><a href="administracion.html"><i class="fa-solid fa-screwdriver-wrench"></i> Administración</a></li>
+                <li><a href="acceso-seguro.html"><i class="fa-solid fa-lock"></i> Acceso Seguro</a></li>
+                <li><a href="informes.html"><i class="fa-solid fa-chart-bar"></i> Informes</a></li>
+            </ul>
+            <button class="btn-hamburguesa" id="btn-hamburguesa">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <div class="menu-movil" id="menu-movil">
+        <ul>
+            <li><a href="index.html"><i class="fa-solid fa-house"></i> Inicio</a></li>
+            <li><a href="que-es-sge.html"><i class="fa-solid fa-book"></i> ¿Qué es un SGE?</a></li>
+            <li><a href="instalacion.html"><i class="fa-solid fa-gear"></i> Instalación</a></li>
+            <li><a href="administracion.html"><i class="fa-solid fa-screwdriver-wrench"></i> Administración</a></li>
+            <li><a href="acceso-seguro.html"><i class="fa-solid fa-lock"></i> Acceso Seguro</a></li>
+            <li><a href="informes.html"><i class="fa-solid fa-chart-bar"></i> Informes</a></li>
+        </ul>
+    </div>
+
+    <div class="cabecera-pagina">
+        <h1><i class="fa-solid fa-chart-bar"></i> Informes y Exportación</h1>
+        <p>Cómo generar informes y exportar información en Dolibarr</p>
+    </div>
+
+    <main>
+
+        <!-- Para qué sirven los informes -->
+        <div class="seccion">
+            <h2><i class="fa-solid fa-circle-info"></i> ¿Para qué sirven los informes?</h2>
+            <p>Los informes son muy importantes en cualquier SGE. Nos permiten ver cómo está la empresa en tiempo real: cuánto hemos vendido este mes, cuáles son los clientes más importantes, qué productos se venden más, cuántas facturas están pendientes de cobro, etc.</p>
+            <p>Dolibarr incluye informes y estadísticas en la mayoría de sus módulos. También permite exportar los datos a Excel o CSV para trabajar con ellos fuera del sistema.</p>
+            <div class="aviso azul">
+                <i class="fa-solid fa-circle-exclamation"></i>
+                <div>Para acceder a los informes hay que tener activados los módulos correspondientes desde <strong>Configuración → Módulos</strong>.</div>
+            </div>
+        </div>
+
+        <!-- Tipos de informes -->
+        <div class="seccion">
+            <h2><i class="fa-solid fa-folder-open"></i> Tipos de informes disponibles</h2>
+            <div class="cuadricula-features">
+                <div class="feature-item">
+                    <i class="fa-solid fa-file-invoice-dollar"></i>
+                    <h4>Facturación</h4>
+                    <p>Facturas emitidas, cobradas y pendientes por período.</p>
+                </div>
+                <div class="feature-item">
+                    <i class="fa-solid fa-chart-line"></i>
+                    <h4>Ventas</h4>
+                    <p>Estadísticas de ventas por producto o cliente.</p>
+                </div>
+                <div class="feature-item">
+                    <i class="fa-solid fa-boxes-stacked"></i>
+                    <h4>Productos</h4>
+                    <p>Estadísticas de los productos más vendidos.</p>
+                </div>
+                <div class="feature-item">
+                    <i class="fa-solid fa-users"></i>
+                    <h4>Clientes</h4>
+                    <p>Clientes activos y deuda pendiente.</p>
+                </div>
+                <div class="feature-item">
+                    <i class="fa-solid fa-coins"></i>
+                    <h4>Contabilidad</h4>
+                    <p>Balance de situación y pérdidas y ganancias.</p>
+                </div>
+                <div class="feature-item">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    <h4>Compras</h4>
+                    <p>Pedidos a proveedores y facturas de compra.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Estadísticas de facturas -->
+        <div class="seccion">
+            <h2><i class="fa-solid fa-chart-column"></i> Estadísticas de facturas</h2>
+            <p>Podemos ver las estadísticas de nuestras facturas a clientes. El sistema muestra gráficos con el número de facturas y los importes por mes y año. También podemos filtrar por cliente, estado o período.</p>
+            <ul class="lista-pasos">
+                <li><div><strong>Ir a Financiera → Facturas a clientes</strong> en el menú superior.</div></li>
+                <li><div><strong>Hacer clic en "Estadísticas"</strong> en el menú de la izquierda.</div></li>
+                <li><div><strong>Aplicar los filtros</strong> que necesitemos: año, cliente, estado.</div></li>
+                <li><div><strong>Hacer clic en "Refrescar"</strong> para ver los resultados.</div></li>
+            </ul>
+            <!-- Captura: pantalla de estadísticas de facturas con filtros -->
+            <img src="img/inform1.png" alt="Estadísticas de facturas a clientes con filtros" class="captura">
+            <p class="pie-captura"><i class="fa-solid fa-camera"></i> Pantalla de Estadísticas de Facturas con los filtros de búsqueda disponibles</p>
+
+            <!-- Captura: gráficos de estadísticas de facturas -->
+            <img src="img/inform2.png" alt="Gráficos de estadísticas de facturas por mes" class="captura">
+            <p class="pie-captura"><i class="fa-solid fa-camera"></i> Resultado con los gráficos de número de facturas e importe por mes</p>
+        </div>
+
+        <!-- Estadísticas de productos -->
+        <div class="seccion">
+            <h2><i class="fa-solid fa-box"></i> Estadísticas de productos</h2>
+            <p>El módulo de Productos también tiene su sección de estadísticas. Podemos ver cuáles son los productos más vendidos, filtrar por tipo, año o cliente.</p>
+            <ul class="lista-pasos">
+                <li><div><strong>Ir a Productos</strong> en el menú superior.</div></li>
+                <li><div><strong>Hacer clic en "Estadísticas"</strong> en el menú de la izquierda.</div></li>
+                <li><div><strong>Seleccionar el tipo</strong> (Producto o Servicio) y el año.</div></li>
+                <li><div><strong>Hacer clic en "Refrescar"</strong> para ver los resultados.</div></li>
+            </ul>
+            <!-- Captura: estadísticas de productos -->
+            <img src="img/inform3.png" alt="Estadísticas de productos en Dolibarr" class="captura">
+            <p class="pie-captura"><i class="fa-solid fa-camera"></i> Pantalla de Estadísticas de Productos con los filtros disponibles</p>
+        </div>
+
+        <!-- Exportación de datos -->
+        <div class="seccion">
+            <h2><i class="fa-solid fa-file-export"></i> Exportación de datos</h2>
+            <p>Dolibarr permite exportar casi cualquier tipo de datos a un archivo CSV o Excel. Así podemos trabajar con los datos fuera del sistema, por ejemplo para hacer informes en Excel o importarlos en otro programa.</p>
+
+            <h3><i class="fa-solid fa-list"></i> Cómo exportar datos</h3>
+            <ul class="lista-pasos">
+                <li><div><strong>Ir a Utilidades → Nueva exportación</strong> en el menú superior.</div></li>
+                <li><div><strong>Elegir el tipo de datos</strong> que queremos exportar: Terceros, Facturas, Productos, etc.</div></li>
+                <li><div><strong>Seleccionar los campos</strong> concretos que queremos incluir en el archivo.</div></li>
+                <li><div><strong>Aplicar filtros</strong> si solo queremos exportar una parte de los datos.</div></li>
+                <li><div><strong>Seleccionar el formato</strong> (CSV) y hacer clic en "Generar".</div></li>
+            </ul>
+            <!-- Captura: pantalla de nueva exportación (Paso 1 - elegir tipo de datos) -->
+            <img src="img/inform4.png" alt="Pantalla de exportación - Paso 1 elegir tipo de datos" class="captura">
+            <p class="pie-captura"><i class="fa-solid fa-camera"></i> Paso 1 de la exportación: elegir el tipo de datos que queremos exportar</p>
+
+            <!-- Captura: pantalla de exportación Paso 5 con el archivo generado -->
+            <img src="img/inform5.png" alt="Pantalla de exportación - archivo CSV generado" class="captura">
+            <p class="pie-captura"><i class="fa-solid fa-camera"></i> Paso final de la exportación: seleccionar formato y generar el archivo CSV</p>
+        </div>
+
+        <!-- CSV en Excel -->
+        <div class="seccion">
+            <h2><i class="fa-solid fa-file-excel"></i> Abrir el archivo exportado en Excel</h2>
+            <p>Una vez que hemos generado el archivo CSV, lo podemos abrir con Excel para ver los datos en una hoja de cálculo y trabajar con ellos. En la imagen vemos el archivo con los datos de los clientes exportados desde Dolibarr.</p>
+            <!-- Captura: archivo CSV abierto en Excel con los datos -->
+            <img src="img/inform6.png" alt="Archivo CSV de Dolibarr abierto en Microsoft Excel" class="captura">
+            <p class="pie-captura"><i class="fa-solid fa-camera"></i> Archivo CSV exportado desde Dolibarr abierto en Microsoft Excel con los datos de clientes</p>
+            <div class="aviso verde">
+                <i class="fa-solid fa-lightbulb"></i>
+                <div><strong>Consejo:</strong> Para que los datos se vean bien en Excel, al abrir el CSV hay que seleccionar el punto y coma (;) como separador de columnas.</div>
+            </div>
+        </div>
+
+        <!-- Tabla de formatos -->
+        <div class="seccion">
+            <h2><i class="fa-solid fa-table"></i> Formatos de exportación disponibles</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th><i class="fa-solid fa-file"></i> Formato</th>
+                        <th><i class="fa-solid fa-tag"></i> Extensión</th>
+                        <th><i class="fa-solid fa-circle-info"></i> Para qué se usa</th>
+                        <th><i class="fa-solid fa-plug"></i> Compatible con</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>CSV</strong></td>
+                        <td>.csv</td>
+                        <td>Importar datos en otras aplicaciones</td>
+                        <td>Excel, Google Sheets, Access...</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Excel</strong></td>
+                        <td>.xlsx</td>
+                        <td>Análisis de datos con hojas de cálculo</td>
+                        <td>Microsoft Excel, LibreOffice Calc</td>
+                    </tr>
+                    <tr>
+                        <td><strong>PDF</strong></td>
+                        <td>.pdf</td>
+                        <td>Documentos formales: facturas, presupuestos</td>
+                        <td>Adobe Reader, cualquier navegador</td>
+                    </tr>
+                    <tr>
+                        <td><strong>XML</strong></td>
+                        <td>.xml</td>
+                        <td>Intercambio de datos con otros sistemas</td>
+                        <td>Otros ERP, facturación electrónica</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+    </main>
+
+    <button id="btn-arriba" title="Volver arriba">
+        <i class="fa-solid fa-chevron-up"></i>
+    </button>
+
+    <footer>
+        <p>
+            <i class="fa-solid fa-code"></i> Trabajo de Lenguaje de Marcas &nbsp;|&nbsp;
+            SGE con Dolibarr &nbsp;|&nbsp;
+            <a href="https://github.com" target="_blank"><i class="fa-brands fa-github"></i> Ver en GitHub</a>
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

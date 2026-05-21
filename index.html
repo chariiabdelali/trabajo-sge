@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SGE - Sistemas de Gestión Empresarial</title>
+    <!-- Hoja de estilos propia -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome para los iconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- BARRA DE NAVEGACIÓN -->
+    <nav>
+        <div class="nav-contenedor">
+
+            <!-- Logo -->
+            <a href="index.html" class="nav-logo">
+                <i class="fa-solid fa-chart-line"></i> SGE Dolibarr
+            </a>
+
+            <!-- Menú de escritorio -->
+            <ul class="nav-enlaces">
+                <li><a href="index.html"><i class="fa-solid fa-house"></i> Inicio</a></li>
+                <li><a href="que-es-sge.html"><i class="fa-solid fa-book"></i> ¿Qué es un SGE?</a></li>
+                <li><a href="instalacion.html"><i class="fa-solid fa-gear"></i> Instalación</a></li>
+                <li><a href="administracion.html"><i class="fa-solid fa-screwdriver-wrench"></i> Administración</a></li>
+                <li><a href="acceso-seguro.html"><i class="fa-solid fa-lock"></i> Acceso Seguro</a></li>
+                <li><a href="informes.html"><i class="fa-solid fa-chart-bar"></i> Informes</a></li>
+            </ul>
+
+            <!-- Botón hamburguesa (solo visible en móvil) -->
+            <button class="btn-hamburguesa" id="btn-hamburguesa">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+        </div>
+    </nav>
+
+    <!-- MENÚ MÓVIL (se abre con el botón hamburguesa) -->
+    <div class="menu-movil" id="menu-movil">
+        <ul>
+            <li><a href="index.html"><i class="fa-solid fa-house"></i> Inicio</a></li>
+            <li><a href="que-es-sge.html"><i class="fa-solid fa-book"></i> ¿Qué es un SGE?</a></li>
+            <li><a href="instalacion.html"><i class="fa-solid fa-gear"></i> Instalación</a></li>
+            <li><a href="administracion.html"><i class="fa-solid fa-screwdriver-wrench"></i> Administración</a></li>
+            <li><a href="acceso-seguro.html"><i class="fa-solid fa-lock"></i> Acceso Seguro</a></li>
+            <li><a href="informes.html"><i class="fa-solid fa-chart-bar"></i> Informes</a></li>
+        </ul>
+    </div>
+
+    <!-- HERO - Cabecera principal -->
+    <section class="hero">
+        <h1><i class="fa-solid fa-building"></i> Sistemas de Gestión Empresarial</h1>
+        <p>Aprende qué son los SGE, cómo se instalan y cómo se usan en una empresa. Caso práctico con <strong>Dolibarr ERP/CRM</strong>.</p>
+    </section>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main>
+
+        <!-- Introducción -->
+        <div class="seccion">
+            <h2><i class="fa-solid fa-circle-info"></i> ¿Qué contiene este sitio web?</h2>
+            <p>Este sitio web recoge toda la información sobre los <strong>Sistemas de Gestión Empresarial (SGE)</strong>. Desde su definición y tipos hasta la instalación y uso real con <strong>Dolibarr</strong>, un ERP gratuito muy usado por pequeñas y medianas empresas.</p>
+            <p>El trabajo está organizado en varias páginas. Usa el menú de arriba para navegar entre ellas.</p>
+        </div>
+
+        <!-- Tarjetas de navegación -->
+        <div class="cuadricula-tarjetas">
+
+            <a href="que-es-sge.html" class="tarjeta">
+                <div class="tarjeta-icono">
+                    <i class="fa-solid fa-book-open"></i>
+                </div>
+                <h3>¿Qué es un SGE?</h3>
+                <p>Definición, tipos de sistemas empresariales y sus características y ventajas principales.</p>
+                <span class="ver-mas"><i class="fa-solid fa-arrow-right"></i> Ver más</span>
+            </a>
+
+            <a href="instalacion.html" class="tarjeta">
+                <div class="tarjeta-icono">
+                    <i class="fa-solid fa-download"></i>
+                </div>
+                <h3>Instalación</h3>
+                <p>Proceso de instalación de Dolibarr en Windows paso a paso con capturas de pantalla reales.</p>
+                <span class="ver-mas"><i class="fa-solid fa-arrow-right"></i> Ver más</span>
+            </a>
+
+            <a href="administracion.html" class="tarjeta">
+                <div class="tarjeta-icono">
+                    <i class="fa-solid fa-screwdriver-wrench"></i>
+                </div>
+                <h3>Administración</h3>
+                <p>Cómo configurar Dolibarr: datos de la empresa, módulos y gestión de usuarios.</p>
+                <span class="ver-mas"><i class="fa-solid fa-arrow-right"></i> Ver más</span>
+            </a>
+
+            <a href="acceso-seguro.html" class="tarjeta">
+                <div class="tarjeta-icono">
+                    <i class="fa-solid fa-shield-halved"></i>
+                </div>
+                <h3>Acceso Seguro</h3>
+                <p>Roles, privilegios y mecanismos de seguridad para proteger la información en Dolibarr.</p>
+                <span class="ver-mas"><i class="fa-solid fa-arrow-right"></i> Ver más</span>
+            </a>
+
+            <a href="informes.html" class="tarjeta">
+                <div class="tarjeta-icono">
+                    <i class="fa-solid fa-file-chart-column"></i>
+                </div>
+                <h3>Informes y Exportación</h3>
+                <p>Cómo generar informes y exportar datos en CSV, Excel y PDF desde Dolibarr.</p>
+                <span class="ver-mas"><i class="fa-solid fa-arrow-right"></i> Ver más</span>
+            </a>
+
+        </div>
+
+        <!-- Por qué Dolibarr -->
+        <div class="seccion">
+            <h2><i class="fa-solid fa-star"></i> ¿Por qué hemos elegido Dolibarr?</h2>
+            <p>Para este trabajo hemos elegido Dolibarr porque es un SGE gratuito, fácil de instalar y muy completo. Estas son sus ventajas principales:</p>
+            <div class="cuadricula-features">
+                <div class="feature-item">
+                    <i class="fa-solid fa-circle-dollar-to-slot"></i>
+                    <h4>Gratuito</h4>
+                    <p>Es de código abierto, sin pagar ninguna licencia.</p>
+                </div>
+                <div class="feature-item">
+                    <i class="fa-solid fa-language"></i>
+                    <h4>En español</h4>
+                    <p>Interfaz disponible en castellano completo.</p>
+                </div>
+                <div class="feature-item">
+                    <i class="fa-solid fa-bolt"></i>
+                    <h4>Fácil instalación</h4>
+                    <p>Con DoliWamp se instala en Windows en minutos.</p>
+                </div>
+                <div class="feature-item">
+                    <i class="fa-solid fa-puzzle-piece"></i>
+                    <h4>Modular</h4>
+                    <p>Solo activas los módulos que necesitas.</p>
+                </div>
+                <div class="feature-item">
+                    <i class="fa-solid fa-user-shield"></i>
+                    <h4>Seguro</h4>
+                    <p>Tiene sistema de roles y permisos por usuario.</p>
+                </div>
+                <div class="feature-item">
+                    <i class="fa-solid fa-building"></i>
+                    <h4>Uso real</h4>
+                    <p>Miles de empresas lo usan en todo el mundo.</p>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- BOTÓN VOLVER ARRIBA -->
+    <button id="btn-arriba" title="Volver arriba">
+        <i class="fa-solid fa-chevron-up"></i>
+    </button>
+
+    <!-- PIE DE PÁGINA -->
+    <footer>
+        <p>
+            <i class="fa-solid fa-code"></i> Trabajo de Lenguaje de Marcas &nbsp;|&nbsp;
+            SGE con Dolibarr &nbsp;|&nbsp;
+            <a href="https://github.com" target="_blank"><i class="fa-brands fa-github"></i> Ver en GitHub</a>
+        </p>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>

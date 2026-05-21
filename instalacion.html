@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instalación de Dolibarr - SGE</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+    <nav>
+        <div class="nav-contenedor">
+            <a href="index.html" class="nav-logo">
+                <i class="fa-solid fa-chart-line"></i> SGE Dolibarr
+            </a>
+            <ul class="nav-enlaces">
+                <li><a href="index.html"><i class="fa-solid fa-house"></i> Inicio</a></li>
+                <li><a href="que-es-sge.html"><i class="fa-solid fa-book"></i> ¿Qué es un SGE?</a></li>
+                <li><a href="instalacion.html"><i class="fa-solid fa-gear"></i> Instalación</a></li>
+                <li><a href="administracion.html"><i class="fa-solid fa-screwdriver-wrench"></i> Administración</a></li>
+                <li><a href="acceso-seguro.html"><i class="fa-solid fa-lock"></i> Acceso Seguro</a></li>
+                <li><a href="informes.html"><i class="fa-solid fa-chart-bar"></i> Informes</a></li>
+            </ul>
+            <button class="btn-hamburguesa" id="btn-hamburguesa">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <div class="menu-movil" id="menu-movil">
+        <ul>
+            <li><a href="index.html"><i class="fa-solid fa-house"></i> Inicio</a></li>
+            <li><a href="que-es-sge.html"><i class="fa-solid fa-book"></i> ¿Qué es un SGE?</a></li>
+            <li><a href="instalacion.html"><i class="fa-solid fa-gear"></i> Instalación</a></li>
+            <li><a href="administracion.html"><i class="fa-solid fa-screwdriver-wrench"></i> Administración</a></li>
+            <li><a href="acceso-seguro.html"><i class="fa-solid fa-lock"></i> Acceso Seguro</a></li>
+            <li><a href="informes.html"><i class="fa-solid fa-chart-bar"></i> Informes</a></li>
+        </ul>
+    </div>
+
+    <div class="cabecera-pagina">
+        <h1><i class="fa-solid fa-gear"></i> Instalación de Dolibarr</h1>
+        <p>Proceso completo de instalación en Windows con DoliWamp</p>
+    </div>
+
+    <main>
+
+        <!-- Qué es Dolibarr -->
+        <div class="seccion">
+            <h2><i class="fa-solid fa-circle-info"></i> ¿Qué es Dolibarr?</h2>
+            <p><strong>Dolibarr ERP/CRM</strong> es un sistema de gestión empresarial gratuito y de código abierto. Está pensado para pequeñas y medianas empresas y autónomos. Con él se puede gestionar clientes, facturas, productos, almacén, contabilidad y mucho más desde el navegador.</p>
+            <div class="aviso verde">
+                <i class="fa-solid fa-circle-check"></i>
+                <div><strong>Requisitos para instalar:</strong> Windows 7 o superior, al menos 512 MB de RAM y conexión a Internet para descargar el instalador.</div>
+            </div>
+        </div>
+
+        <!-- Paso 1 - Descargar -->
+        <div class="seccion">
+            <h2><i class="fa-solid fa-download"></i> Paso 1 — Descargar DoliWamp</h2>
+            <p><strong>DoliWamp</strong> es un paquete que incluye todo lo necesario para instalar Dolibarr en Windows: el propio Dolibarr, un servidor web Apache, PHP y MySQL. Es la forma más sencilla de instalarlo.</p>
+            <ul class="lista-pasos">
+                <li><div><strong>Abrir el navegador</strong> y entrar en la web de SourceForge donde está disponible DoliWamp.</div></li>
+                <li><div><strong>Buscar el instalador DoliWamp</strong> para Windows en la lista de descargas.</div></li>
+                <li><div><strong>Hacer clic en "Download Latest Version"</strong> para descargar el archivo .exe.</div></li>
+                <li><div><strong>Esperar a que se descargue</strong> el archivo en la carpeta de Descargas.</div></li>
+            </ul>
+            <!-- Captura: página de descarga de DoliWamp en SourceForge -->
+            <img src="img/instalacion1.png" alt="Página de descarga de Dolibarr en SourceForge" class="captura">
+            <p class="pie-captura"><i class="fa-solid fa-camera"></i> Página de descarga de DoliWamp en SourceForge (sourceforge.net)</p>
+        </div>
+
+        <!-- Paso 2 - Configuración de la base de datos -->
+        <div class="seccion">
+            <h2><i class="fa-solid fa-database"></i> Paso 2 — Configuración de la base de datos</h2>
+            <p>Una vez que ejecutamos el instalador y seguimos los pasos, el asistente configura automáticamente la base de datos. Veremos una pantalla con todos los parámetros verificados con un tick verde.</p>
+            <ul class="lista-pasos">
+                <li><div><strong>Ejecutar el archivo .exe</strong> descargado haciendo doble clic sobre él.</div></li>
+                <li><div><strong>Seguir el asistente</strong> de instalación aceptando los términos y eligiendo la carpeta.</div></li>
+                <li><div><strong>El instalador crea la base de datos</strong> automáticamente con los datos por defecto.</div></li>
+                <li><div><strong>Comprobar que todos los elementos</strong> aparecen con un tick verde (✓).</div></li>
+            </ul>
+            <!-- Captura: pantalla de configuración de base de datos con todos los ticks verdes -->
+            <img src="img/instalacion2.png" alt="Configuración de la base de datos con ticks verdes" class="captura">
+            <p class="pie-captura"><i class="fa-solid fa-camera"></i> El asistente verifica que la base de datos se ha creado correctamente</p>
+        </div>
+
+        <!-- Paso 3 - Crear administrador -->
+        <div class="seccion">
+            <h2><i class="fa-solid fa-user-plus"></i> Paso 3 — Crear el usuario administrador</h2>
+            <p>El último paso de la instalación es crear el usuario administrador. Este usuario tendrá acceso total al sistema.</p>
+            <ul class="lista-pasos">
+                <li><div><strong>El asistente muestra el formulario</strong> de creación de la cuenta administrador.</div></li>
+                <li><div><strong>Introducir el nombre de usuario</strong> (por defecto "admin").</div></li>
+                <li><div><strong>Escribir una contraseña segura</strong> y repetirla en el segundo campo.</div></li>
+                <li><div><strong>Hacer clic en "Siguiente paso"</strong> para finalizar la instalación.</div></li>
+            </ul>
+            <!-- Captura: pantalla de creación del usuario administrador -->
+            <img src="img/instalacion3.png" alt="Formulario de creación del usuario administrador" class="captura">
+            <p class="pie-captura"><i class="fa-solid fa-camera"></i> Formulario para crear la cuenta de administrador de Dolibarr</p>
+        </div>
+
+        <!-- Paso 4 - Login -->
+        <div class="seccion">
+            <h2><i class="fa-solid fa-right-to-bracket"></i> Paso 4 — Pantalla de inicio de sesión</h2>
+            <p>Una vez instalado Dolibarr, podemos acceder a él desde el navegador. La dirección es <strong>http://localhost/dolibarr</strong>. Nos aparecerá la pantalla de login donde introducimos el usuario y la contraseña.</p>
+            <ul class="lista-pasos">
+                <li><div><strong>Abrir el navegador</strong> y escribir: http://localhost/dolibarr</div></li>
+                <li><div><strong>Introducir el usuario</strong> "admin" y la contraseña que pusimos.</div></li>
+                <li><div><strong>Hacer clic en "CONEXIÓN"</strong> para entrar al sistema.</div></li>
+            </ul>
+            <!-- Captura: pantalla de login de Dolibarr -->
+            <img src="img/instalacion4.png" alt="Pantalla de login de Dolibarr" class="captura">
+            <p class="pie-captura"><i class="fa-solid fa-camera"></i> Pantalla de inicio de sesión de Dolibarr (http://localhost/dolibarr)</p>
+        </div>
+
+        <!-- Paso 5 - Panel de inicio -->
+        <div class="seccion">
+            <h2><i class="fa-solid fa-gauge"></i> Paso 5 — Panel de inicio</h2>
+            <p>Tras iniciar sesión, accedemos al panel principal de Dolibarr. Aquí nos indica que debemos completar la configuración inicial antes de empezar a usar el sistema.</p>
+            <!-- Captura: panel de inicio de Dolibarr después de entrar -->
+            <img src="img/instalacion5.png" alt="Panel de inicio de Dolibarr" class="captura">
+            <p class="pie-captura"><i class="fa-solid fa-camera"></i> Panel de inicio de Dolibarr tras el primer acceso como administrador</p>
+            <div class="aviso verde">
+                <i class="fa-solid fa-circle-check"></i>
+                <div><strong>¡Instalación completada!</strong> Dolibarr está funcionando en el ordenador. Para acceder siempre hay que tener DoliWamp iniciado con los servicios activos.</div>
+            </div>
+        </div>
+
+    </main>
+
+    <button id="btn-arriba" title="Volver arriba">
+        <i class="fa-solid fa-chevron-up"></i>
+    </button>
+
+    <footer>
+        <p>
+            <i class="fa-solid fa-code"></i> Trabajo de Lenguaje de Marcas &nbsp;|&nbsp;
+            SGE con Dolibarr &nbsp;|&nbsp;
+            <a href="https://github.com" target="_blank"><i class="fa-brands fa-github"></i> Ver en GitHub</a>
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
